@@ -1,0 +1,6 @@
+crewai
+litserve
+python-dotenv
+requests
+qdrant-client[fastembed]
+fastmcp
